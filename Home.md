@@ -1,4 +1,4 @@
-Welcome to the Compact wiki!
+Welcome to the OpenGalvo wiki!
 
 We are working on giving the Maker community a solution for driving galvos in hobby projects.
 
@@ -10,9 +10,9 @@ XY2-100 protocol specification can be found at using a google search which might
 * -Support G90/G91 Absolute/Relative coordinates
 * -Support M3/(M4)/M5 to control the laser
 * -Be slightly configurable to select
-1. --some options for the laser signal
-1. --configure some pins for SSR relays
-1. --configure laser auto on/off with G1/G0
+* * some options for the laser signal
+* * configure some pins for SSR relays
+* * configure laser auto on/off with G1/G0
 * -Support forwarding of GCodes to a slave controller (which can handle stepper motors and syncronize using M400)
 
 Both goals and current implementation are moving... :)
